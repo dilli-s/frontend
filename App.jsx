@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 // Pages
@@ -26,4 +27,9 @@ function App() {
   );
 }
 
+=======
+function App(){
+    return<h1>Phishscale Working</h1>
+}
+>>>>>>> 457ed65 (deploy)
 export default App;
